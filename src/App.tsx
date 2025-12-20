@@ -1,11 +1,20 @@
-import Teste from './Teste'
-import EstiloGlobal from './styles'
+
+import Sidebar from './containers/Sidebar'
+import Projects from './containers/Projects'
+import Sobre from './containers/Sobre'
+import EstiloGlobal, { Container } from './styles'
 
 function App() {
   return (
     <>
       <EstiloGlobal />
-      <Teste />
+      <Container>
+      <Sidebar />
+      <main>
+        <Sobre />
+        <Projects />
+      </main>
+      </Container>
     </>
   )
 }
